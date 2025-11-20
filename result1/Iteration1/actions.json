@@ -1,0 +1,118 @@
+[
+    {
+        "actionName": "Action",
+        "steps": [
+            {
+                "stepId": "STEP1",
+                "stepName": "Url: petstore.octoperf.com",
+                "infFile": "t1.inf",
+                "time": 1763670747759
+            },
+            {
+                "stepId": "STEP2",
+                "stepName": "Url: Catalog.action",
+                "infFile": "t3.inf",
+                "time": 1763670748725
+            },
+            {
+                "stepId": "STEP3",
+                "stepName": "Submit Data: Account.action",
+                "infFile": "t4.inf",
+                "time": 1763670749187
+            },
+            {
+                "stepId": "STEP4",
+                "stepName": "Url: Catalog.action_2",
+                "infFile": "t6.inf",
+                "time": 1763670749530
+            },
+            {
+                "stepId": "STEP5",
+                "stepName": "Url: Catalog.action_3",
+                "infFile": "t8.inf",
+                "time": 1763670749870
+            },
+            {
+                "stepId": "STEP6",
+                "stepName": "Url: Catalog.action_4",
+                "infFile": "t9.inf",
+                "time": 1763670750413
+            },
+            {
+                "stepId": "STEP7",
+                "stepName": "Url: Cart.action",
+                "infFile": "t10.inf",
+                "time": 1763670750690
+            },
+            {
+                "stepId": "STEP8",
+                "stepName": "Url: Order.action",
+                "infFile": "t11.inf",
+                "time": 1763670751163
+            },
+            {
+                "stepId": "STEP9",
+                "stepName": "Submit Data: Order.action_2",
+                "infFile": "t12.inf",
+                "time": 1763670751632
+            },
+            {
+                "stepId": "STEP10",
+                "stepName": "Url: Order.action_3",
+                "infFile": "t13.inf",
+                "time": 1763670751936
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "T_01_Launch",
+                "rawStartTime": 1763670746197,
+                "rawEndTime": 1763670748741,
+                "thinkTime": 0.0,
+                "wastedTime": 0.1575329303741455
+            },
+            {
+                "transactionName": "T02_Login",
+                "rawStartTime": 1763670748756,
+                "rawEndTime": 1763670749203,
+                "thinkTime": 0.0,
+                "wastedTime": 0.005998134613037109
+            },
+            {
+                "transactionName": "T03_Select_CatagoryID",
+                "rawStartTime": 1763670749264,
+                "rawEndTime": 1763670749543,
+                "thinkTime": 0.0,
+                "wastedTime": 0.008694887161254883
+            },
+            {
+                "transactionName": "T04_Select_ProductID",
+                "rawStartTime": 1763670749605,
+                "rawEndTime": 1763670749883,
+                "thinkTime": 0.0,
+                "wastedTime": 0.004806041717529297
+            },
+            {
+                "transactionName": "T_05_SelectItemID",
+                "rawStartTime": 1763670749929,
+                "rawEndTime": 1763670750426,
+                "thinkTime": 0.0,
+                "wastedTime": 0.0051631927490234379
+            },
+            {
+                "transactionName": "T_06_Order",
+                "rawStartTime": 1763670750706,
+                "rawEndTime": 1763670751638,
+                "thinkTime": 0.0,
+                "wastedTime": 0.010584354400634766
+            },
+            {
+                "transactionName": "T_07_Confirm",
+                "rawStartTime": 1763670751654,
+                "rawEndTime": 1763670751938,
+                "thinkTime": 0.0,
+                "wastedTime": 0.0047686100006103519
+            }
+        ]
+    }
+]

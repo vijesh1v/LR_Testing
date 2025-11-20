@@ -1,0 +1,19 @@
+name: Run LoadRunner test
+
+on: [push, pull_request]
+
+jobs:
+  run-loadrunner:
+    runs-on: [self-hosted, windows, loadrunner]  # your self-hosted runner labels
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run LoadRunner scenario
+        run: |
+          $date = Get-Date -Format "yyyyMMddHHmmss"
+          $scenarioPath = "C:\github\work\your-repo\Petstore_LR_Script\petstore.lrs"
+          $resultsPath  = "C:\github\work\your-repo\Petstore_LR_Script\results\run_$date"
+
+          "C:\Program Files (x86)\Micro Focus\LoadRunner\bin\lr_cmd.exe" `
+            -run -scenario_file "$scenarioPath" -result_name "$resultsPath"

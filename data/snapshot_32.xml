@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HTTPSnapshot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" id="32">
+  <HTTPTask id="308" hostname="nav-edge.smartscreen.microsoft.com" path="/api/browser/edge/navigate/3" url="https://nav-edge.smartscreen.microsoft.com/api/browser/edge/navigate/3" ip="40.74.81.198" port="443" connectionId="27" origin="Primary" frame="1" startDateTime="2025-10-21T12:04:54.011+05:30" startTime="433323375" endTime="433323531">
+    <HTTPRequest method="POST">
+      <HTTPHeaders>
+        <HTTPHeaderEntity name="Host" index="0">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>bmF2LWVkZ2Uuc21hcnRzY3JlZW4ubWljcm9zb2Z0LmNvbQ==</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPHeaderEntity name="Connection" index="1">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>a2VlcC1hbGl2ZQ==</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPHeaderEntity name="Content-Length" index="2">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>MjEzMA==</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPHeaderEntity name="Authorization" index="3">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>U21hcnRTY3JlZW5IYXNoIGV5SmhkWFJvU1dRaU9pSTBNV0UwTXpoaVl5MHhNalE1TFRRelpETXRZVEkyWkMwMk9XTmtOakpqTURnek1UY2lMQ0FpYTJWNUlqb2lURmhsTWxwSU5qQlBVWEZET1hOTFpHaEtNbnBPVVQwOUlpd2dJbWhoYzJnaU9pSm5VMEU0V25CRGFpODVORDBpZlE9PQ==</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPHeaderEntity name="Content-Type" index="4">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>YXBwbGljYXRpb24vanNvbjsgY2hhcnNldD11dGYtOA==</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPHeaderEntity name="Sec-Fetch-Site" index="5">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>bm9uZQ==</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPHeaderEntity name="Sec-Fetch-Mode" index="6">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>bm8tY29ycw==</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPHeaderEntity name="Sec-Fetch-Dest" index="7">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>ZW1wdHk=</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPHeaderEntity name="User-Agent" index="8">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>TW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0MS4wLjAuMCBTYWZhcmkvNTM3LjM2IEVkZy8xNDEuMC4wLjA=</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPHeaderEntity name="Accept-Encoding" index="9">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>Z3ppcCwgZGVmbGF0ZSwgYnIsIHpzdGQ=</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPAllHeaders>
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>UE9TVCAvYXBpL2Jyb3dzZXIvZWRnZS9uYXZpZ2F0ZS8zIEhUVFAvMS4xDQpIb3N0OiBuYXYtZWRnZS5zbWFydHNjcmVlbi5taWNyb3NvZnQuY29tDQpDb25uZWN0aW9uOiBrZWVwLWFsaXZlDQpDb250ZW50LUxlbmd0aDogMjEzMA0KQXV0aG9yaXphdGlvbjogU21hcnRTY3JlZW5IYXNoIGV5SmhkWFJvU1dRaU9pSTBNV0UwTXpoaVl5MHhNalE1TFRRelpETXRZVEkyWkMwMk9XTmtOakpqTURnek1UY2lMQ0FpYTJWNUlqb2lURmhsTWxwSU5qQlBVWEZET1hOTFpHaEtNbnBPVVQwOUlpd2dJbWhoYzJnaU9pSm5VMEU0V25CRGFpODVORDBpZlE9PQ0KQ29udGVudC1UeXBlOiBhcHBsaWNhdGlvbi9qc29uOyBjaGFyc2V0PXV0Zi04DQpTZWMtRmV0Y2gtU2l0ZTogbm9uZQ0KU2VjLUZldGNoLU1vZGU6IG5vLWNvcnMNClNlYy1GZXRjaC1EZXN0OiBlbXB0eQ0KVXNlci1BZ2VudDogTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0MS4wLjAuMCBTYWZhcmkvNTM3LjM2IEVkZy8xNDEuMC4wLjANCkFjY2VwdC1FbmNvZGluZzogZ3ppcCwgZGVmbGF0ZSwgYnIsIHpzdGQNCg0K</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPAllHeaders>
+      </HTTPHeaders>
+      <HTTPBody>
+        <HTTPDataSet>
+          <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="4">
+            <ActualData>eyJ1c2VyQWdlbnQiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTQxLjAuMC4wIFNhZmFyaS81MzcuMzYgRWRnLzE0MS4wLjAuMCIsInJlZGlyZWN0Q2hhaW4iOnsic291cmNlIjoiaHR0cHM6Ly9wZXRzdG9yZS5vY3RvcGVyZi5jb20vYWN0aW9ucy9DYXJ0LmFjdGlvbj9hZGRJdGVtVG9DYXJ0PSZ3b3JraW5nSXRlbUlkPUVTVC0xIiwiY2hhaW4iOltdfSwiaWRlbnRpdHkiOnsidXNlciI6eyJsb2NhbGUiOiJlbi1VUyJ9LCJkZXZpY2UiOnsiaWQiOm51bGwsImN1c3RvbUlkIjoiYjA3OGY1N2QtNTg5MC00OTUwLWI1ZjMtMDQwNjZhMTkyNzk5Iiwib25saW5lSWRUaWNrZXQiOiJ0PUd3RDJBZDl0QkFBVU5HV2ZuZEEvWUpycVRHZVo3RWdZQUhwdm9YRU9aZ0FBRUhmVWhZSjFOTXlEekt1TUFMTzVoNGpBQWF5RjRTZ3o4VFhCdGsxcy9Ob3NUNkJ6SVV6MUh0alJXN1hjdFR2ZUF1MERhZXRBbkE5MTdSU1hRN3owVXYzdDJwTzNlcVZYK2VDK3AxRDZ1blVTWVN2VERKNGVHdzlrWlBFbFZzTnZ5MVdhVzc1STRLQUlQWUFaUEZzTVpCU2lvUFhWWjFOaFJTTFZjeFV0aGxNei9PQU9TdHZML2NSbUdSTlc2VXBNbzhuMTcrdURzcGNKVVMySm12UHVQai9MSlAzZVNiWXRteXNnanNzTUYycmVSZGlRRldIa3B6S0FvN3ZtTUx5T2NZSEtGdXhHNU1DclRwK3ZROHFoUDZBMWFaZ2hFZVdJN2NXVEpVTlJ1NWg4WkNiL3VPVXhraklhL2xmNFNaY2g3ZWtlSzR1OFhPMklsekMwNnZPZEtYTjRGckFOQjZGZXhWR2RPQVh5Y1UySHlyMG82YjdGdy9iUjh5d09wSDVneDZzK3dqNDlxbFY4cEtxUDRpSEJiTHVrL3plK0hLcU8yTjQ3OTZIY0xyTUtiNUdQM2lYVkN3ZlBmMTR3ZDhnUXY3bHFFS0xvZ29wUW9BMkdjYU1YYjJJZUhZYTdwQW0xdll1K0tiWW1TWHh5NkF4WEFTOVRJaGtSbXc4Rm9QcTdObzg2SlJPUXVJNEQydFdWZ0UxMjVreGdBZE1RU1dzcmNXeE1LM1FQN0F3ZTBacUZuT09YbXJ3R3YreHljZHNnQkxxdmM0b3lGTWtCWEhaOC8vZnNwVmpPUnliYzFtSGNpYkExRnV3TDVvSVJlRmI2QVE9PSZwPSIsImZhbWlseSI6MywibG9jYWxlIjoiZW4tVVMiLCJvc1ZlcnNpb24iOiIxMC4wLjI2MjAwLjY4OTkuZ2VfcmVsZWFzZSIsImJyb3dzZXIiOnsiaW50ZXJuZXRFeHBsb3JlciI6IjkuMTEuMjYxMDAuMCJ9LCJuZXRKb2luU3RhdHVzIjoyLCJlbnRlcnByaXNlIjp7fSwiY2xvdWRTa3UiOmZhbHNlLCJhcmNoaXRlY3R1cmUiOjl9LCJjYWxsZXIiOnsibG9jYWxlIjoiZW4tVVMiLCJuYW1lIjoiIiwidmVyc2lvbiI6IjE0MS4wLjM1MzcuODUgKE9mZmljaWFsIGJ1aWxkKSAifSwiY2xpZW50Ijp7InZlcnNpb24iOiIyODE0ODM3MzEwNzUwNzIiLCJkYXRhIjp7InRvcFRyYWZmaWMiOiI2MzgwMDQxNzA0NjQwOTQ5ODIiLCJjdXN0b21TeW5jaHJvbm91c0xvb2t1cFVyaXMiOiIwIiwiZWRnZVNldHRpbmdzIjoiMi4wLWE4MmNiMjg5N2E4YmY5NDQ1ZDY4ZGNjMmJlMDVhZjg5YWQ0YjJmZGExZmRkYjI5NTI2OTNiZTdjZDUzNTNhZDMiLCJjdXN0b21TZXR0aW5ncyI6IkY5NUJBNzg3NDk5QUI0RkE5RUZGRjQ3MkNFMzgzQTE0In19fSwiY29uZmlnIjp7InVzZXIiOnsidXJpUmVwdXRhdGlvbiI6eyJlbmZvcmNlZEJ5UG9saWN5IjpmYWxzZSwibGV2ZWwiOiJ3YXJuIn19LCJkZXZpY2UiOnsiYXBwQ29udHJvbCI6eyJsZXZlbCI6ImFueXdoZXJlIn0sImFwcFJlcHV0YXRpb24iOnsiZW5mb3JjZWRCeVBvbGljeSI6ZmFsc2UsImxldmVsIjoid2FybiJ9fX0sImRlc3RpbmF0aW9uIjp7InVyaSI6Imh0dHBzOi8vcGV0c3RvcmUub2N0b3BlcmYuY29tL2FjdGlvbnMvT3JkZXIuYWN0aW9uP25ld09yZGVyRm9ybT0iLCJpcCI6Ijc4LjQ2LjEwOS4yMSJ9LCJyZWZlcnJlciI6eyJ1cmkiOiJodHRwczovL3BldHN0b3JlLm9jdG9wZXJmLmNvbS9hY3Rpb25zL0NhcnQuYWN0aW9uP2FkZEl0ZW1Ub0NhcnQ9JndvcmtpbmdJdGVtSWQ9RVNULTEiLCJpcCI6Ijc4LjQ2LjEwOS4yMSJ9LCJ0eXBlIjoidG9wIiwiZm9yY2VTZXJ2aWNlRGV0ZXJtaW5hdGlvbiI6ZmFsc2UsImNvcnJlbGF0aW9uSWQiOiIzMDU5ZTg0Yy00Y2YzLTQzMGMtODYzZS0xMjczNWY5N2UwYjMiLCJzeW5jaHJvbm91cyI6ZmFsc2V9</ActualData>
+          </HTTPData>
+        </HTTPDataSet>
+        <IsExternalData>false</IsExternalData>
+      </HTTPBody>
+    </HTTPRequest>
+    <HTTPResponse>
+      <contentLenght>1033</contentLenght>
+      <HTTPHeaders>
+        <HTTPHeaderEntity name="Date" index="0">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>VHVlLCAyMSBPY3QgMjAyNSAwNjozNDoxMSBHTVQ=</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPHeaderEntity name="Content-Type" index="1">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>YXBwbGljYXRpb24vanNvbjsgY2hhcnNldD11dGYtOA==</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPHeaderEntity name="Content-Length" index="2">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>MTAzMw==</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPHeaderEntity name="Connection" index="3">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>a2VlcC1hbGl2ZQ==</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPHeaderEntity name="Server" index="4">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>S2VzdHJlbA==</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPHeaderEntity name="Cache-Control" index="5">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>bWF4LWFnZT0wLCBwcml2YXRl</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPHeaderEntity name="Request-Context" index="6">
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>YXBwSWQ9Y2lkLXYxOjE3MjY3Y2E0LTExNDgtNDg4YS1hMTBlLWJlMTRlZTA1OTJhYg==</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPHeaderEntity>
+        <HTTPAllHeaders>
+          <HTTPDataSet>
+            <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="1">
+              <ActualData>SFRUUC8xLjEgMjAwIE9LDQpEYXRlOiBUdWUsIDIxIE9jdCAyMDI1IDA2OjM0OjExIEdNVA0KQ29udGVudC1UeXBlOiBhcHBsaWNhdGlvbi9qc29uOyBjaGFyc2V0PXV0Zi04DQpDb250ZW50LUxlbmd0aDogMTAzMw0KQ29ubmVjdGlvbjoga2VlcC1hbGl2ZQ0KU2VydmVyOiBLZXN0cmVsDQpDYWNoZS1Db250cm9sOiBtYXgtYWdlPTAsIHByaXZhdGUNClJlcXVlc3QtQ29udGV4dDogYXBwSWQ9Y2lkLXYxOjE3MjY3Y2E0LTExNDgtNDg4YS1hMTBlLWJlMTRlZTA1OTJhYg0KDQo=</ActualData>
+            </HTTPData>
+          </HTTPDataSet>
+          <IsExternalData>false</IsExternalData>
+        </HTTPAllHeaders>
+      </HTTPHeaders>
+      <HTTPBody>
+        <HTTPDataSet>
+          <HTTPData dataFilePath="" dfeDataType="Raw" sectionDataType="4">
+            <ActualData>eyJhY3Rpb25zIjpbeyIkdHlwZSI6ImNhY2hlIiwia2V5Ijp7InVyaSI6InBldHN0b3JlLm9jdG9wZXJmLmNvbS9hY3Rpb25zL29yZGVyLmFjdGlvbj9uZXdvcmRlcmZvcm09IiwiaW5oZXJpdGFuY2UiOiJub25lIn0sIm1heEFnZSI6MTAwODAwMDAwMDAwLCJzZXJ2ZXJDb250ZXh0IjoiMTtmOTRjMDI1Zi03NTIzLTY5NzItYjYxMy1jZTJjMjQ2YzU1Y2U7VU5LTjoxMDA7MC4wMSIsInJlc3BvbnNlQ2F0ZWdvcnkiOiJBbGxvd2VkIiwicmVzdWx0Ijp7IiR0eXBlIjoiZXZhbHVhdGUifX1dLCJzZXJ2ZXJDb250ZXh0IjoiMTtmOTRjMDI1Zi03NTIzLTY5NzItYjYxMy1jZTJjMjQ2YzU1Y2U7VU5LTjoxMDA7MC4wMSIsInJlc3VsdCI6eyIkdHlwZSI6ImV2YWx1YXRlIiwicmVzcG9uc2VDYXRlZ29yeSI6IkFsbG93ZWQiLCJzZXJ2ZXJDb250ZXh0IjoiMTtmOTRjMDI1Zi03NTIzLTY5NzItYjYxMy1jZTJjMjQ2YzU1Y2U7VU5LTjoxMDA7MC4wMSIsImZlZWRiYWNrVXJsIjoiaHR0cHM6Ly9mZWVkYmFjay5zbWFydHNjcmVlbi5taWNyb3NvZnQuY29tL2ZlZWRiYWNrLmFzcHg/dj02JnQ9MTI1NTMmcmVzdWx0PW5vbmUmdHlwZT10b3AmdXI9VU5LTiUzQTEwMCZvc1Zlcj0xMC4wLjI2MjAwLjY4OTkuZ2VfcmVsZWFzZSZpZVZlcj05LjExLjI2MTAwLjAmcHJvZEd1aWQ9NDFhNDM4YmMtMTI0OS00M2QzLWEyNmQtNjljZDYyYzA4MzE3JmxvY2FsZT1lbi1VUyZmdj0yODE0ODM3MzEwNzUwNzImZHY9NjM4MDA0MTcwNDY0MDk0OTgyJnVybD1hSFIwY0hNNkx5OXdaWFJ6ZEc5eVpTNXZZM1J2Y0dWeVppNWpiMjB2WVdOMGFXOXVjeTlQY21SbGNpNWhZM1JwYjI0JTJGYm1WM1QzSmtaWEpHYjNKdFBRJTNEJTNEJnJlZlVybD1hSFIwY0hNNkx5OXdaWFJ6ZEc5eVpTNXZZM1J2Y0dWeVppNWpiMjB2WVdOMGFXOXVjeTlEWVhKMExtRmpkR2x2Ymo5aFpHUkpkR1Z0Vkc5RFlYSjBQU1ozYjNKcmFXNW5TWFJsYlVsa1BVVlRWQzB4Jmhvc3RJcD03OC40Ni4xMDkuMjEmY29ycklkPTMwNTllODRjLTRjZjMtNDMwYy04NjNlLTEyNzM1Zjk3ZTBiMyJ9fQ==</ActualData>
+          </HTTPData>
+        </HTTPDataSet>
+        <IsExternalData>false</IsExternalData>
+      </HTTPBody>
+      <TcpPackets>
+        <PacketInfo time="433323515" offset="0" length="1302" />
+      </TcpPackets>
+    </HTTPResponse>
+  </HTTPTask>
+</HTTPSnapshot>
