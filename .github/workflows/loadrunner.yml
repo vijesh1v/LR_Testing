@@ -12,8 +12,8 @@ jobs:
       - name: Run LoadRunner scenario
         run: |
           $date = Get-Date -Format "yyyyMMddHHmmss"
-          $scenarioPath = "C:\github\work\your-repo\Petstore_LR_Script\petstore.lrs"
-          $resultsPath  = "C:\github\work\your-repo\Petstore_LR_Script\results\run_$date"
+          $scenarioPath = "D:\LR_Scripts\jpetstore\jpetstore.usr"
+          $resultsPath  = "D:\LR_Scripts\jpetstore\results1\run_$date"
 
-          "C:\Program Files (x86)\Micro Focus\LoadRunner\bin\lr_cmd.exe" `
+          "C:\Program Files (x86)\OpenText\LoadRunner\bin\VuGen.exe" `
             -run -scenario_file "$scenarioPath" -result_name "$resultsPath"
